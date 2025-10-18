@@ -1,0 +1,31 @@
+<html>
+    <head>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>
+    My resposive page
+ </title>
+ <link rel="icon" type="x-icon" href="images/pr3logo.jpg"/>
+ <link rel="stylesheet" href="index.css"/>
+    </head>
+    <body>
+        <header>
+         <nav>
+            <div class="logo">My responsive Page</div>
+            <ul id="navlist">
+               <li>Home</li>
+               <li>About</li>
+               <li>Services</li>
+               <li>Contact</li>
+            </ul>
+            <div class="menu" onclick="menuClick()">&#9776;</div>
+         </nav>
+        </header>
+        <section>Section</section>
+        <footer>Copyright @ 2025. All rights Reserved</footer>
+    </body>
+    <script>
+      function menuClick(){
+         document.getElementById("navlist").classList.toggle("active");
+      }
+    </script>
+ </html>
